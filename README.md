@@ -2,6 +2,8 @@
 
 # Pixel Soul Studio · 免费像素素材库
 
+![README 浏览量](https://hits.sh/github.com/Soulk000/PSS-Assets.svg?style=flat-square&label=README%20views&color=82e3c7&labelColor=1d2a35)
+
 **900 张透明 PNG　·　300 个题材　·　12 个分类**
 
 所有素材均由 **Pixel Soul Studio（PSS）** 生成。每个题材都有 16、32、64 px 三种独立生成的版本。
